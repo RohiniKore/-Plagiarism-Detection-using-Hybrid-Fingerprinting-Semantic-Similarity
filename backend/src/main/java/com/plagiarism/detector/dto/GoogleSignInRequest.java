@@ -1,0 +1,6 @@
+package com.plagiarism.detector.dto;
+
+import jakarta.validation.constraints.NotBlank;
+
+public record GoogleSignInRequest(@NotBlank String idToken) {
+}

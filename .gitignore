@@ -1,0 +1,26 @@
+# Backend (Maven/Java)
+backend/target/
+backend/data/
+
+# Logs
+*.log
+
+# Semantic service (Python)
+semantic-service/.venv/
+semantic-service/__pycache__/
+semantic-service/.pytest_cache/
+semantic-service/*.pyc
+
+# Frontend (Node)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Claude Code local config
+.claude/

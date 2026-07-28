@@ -1,0 +1,39 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: plagiarism-detector
+  datasource:
+    url: jdbc:postgresql://localhost:5432/plagiarismdb
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    open-in-view: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 20MB
+
+plagiarism:
+  winnowing:
+    kgram-size: 5
+    window-size: 4
+  hybrid:
+    default-alpha: 0.5
+  semantic-service:
+    base-url: http://localhost:8000
+
+app:
+  frontend-base-url: http://localhost:5173
+  google:
+    # Placeholder -- create an OAuth Client ID in Google Cloud Console and set
+    # this (or the APP_GOOGLE_CLIENTID env var) to enable "Sign in with Google".
+    client-id: ""
